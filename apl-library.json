@@ -1,0 +1,20 @@
+{
+  "name": "stac_geoparquet",
+  "package": "stac-geoparquet",
+  "version": "1.0.0",
+  "title": "مكتبة stac_geoparquet — مكتبة stac_geoparquet للغة APL للغة APL",
+  "description": "مكتبة stac_geoparquet للغة APL. كلمات عربية للغة APL تلف حزمة stac_geoparquet.",
+  "entry": "stac_geoparquet_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "stac-geoparquet"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "stac_geoparquet"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-stac_geoparquet"
+}
